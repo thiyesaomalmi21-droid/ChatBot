@@ -45,7 +45,7 @@ function chat() {
         redirect: "follow"
     };
 
-    fetch("https://api.groq.com/openai/v1/responses", requestOptions)
+    fetch("", requestOptions)
         .then((response) => response.json())
         .then((result) => {
             let aiText = result.output[1].content[0].text;
